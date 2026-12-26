@@ -1,4 +1,4 @@
-# BrightnessTray
+# BrightnessTray - 데스크탑 모니터 밝기 조절 프로그램
 
 데스크탑 모니터의 밝기를 마우스로 조절하는 작은 윈도우 앱입니다.
 
