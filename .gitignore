@@ -1,0 +1,11 @@
+# 빌드 결과물 (배포는 Releases에서)
+*.exe
+*.zip
+dist/
+src/app.ico
+
+# 사용자마다 다른 개인 설정
+settings.ini
+
+# 이전 디자인 백업
+backup/
